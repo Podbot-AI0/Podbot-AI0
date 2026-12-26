@@ -19,5 +19,6 @@ Private und interne Softwareprojekte – einheitlich strukturiert und versionier
 
 | Projekt | Beschreibung | Sichtbarkeit |
 |---------|--------------|--------------|
+| [`podbot-launcher`](https://github.com/Podbot-AI0/podbot-launcher) | Desktop-Launcher: GitHub-Updates prüfen, installieren, aktualisieren, starten, deinstallieren (Linux & Windows) | öffentlich |
 | [`protonmail-desktop-app`](https://github.com/Podbot-AI0/protonmail-desktop-app) | Inoffizieller Desktop-Wrapper für die Proton-Mail-Web-App (Linux & Windows) | öffentlich |
 | [`project-template`](https://github.com/Podbot-AI0/project-template) | Standardvorlage für neue Repositories | privat |
