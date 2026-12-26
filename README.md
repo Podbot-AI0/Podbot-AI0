@@ -1,0 +1,22 @@
+# Podbot-AI0
+
+Private und interne Softwareprojekte – einheitlich strukturiert und versioniert.
+
+## Struktur-Konventionen
+
+- **Ein Repository pro Projekt**, Name in `kebab-case` (z. B. `stromnetz-dashboard`)
+- Standardmäßig **privat**; öffentlich nur, wenn ausdrücklich gewünscht
+- Neue Projekte entstehen aus [`project-template`](https://github.com/Podbot-AI0/project-template)
+  (GitHub-Template-Repo) mit einheitlichem Grundgerüst
+- Einheitliche Dateien: `README.md`, `CHANGELOG.md`, `LICENSE`, `CONTRIBUTING.md`,
+  `SECURITY.md`, `.gitignore`, `.editorconfig`, `.env.example`
+- Ordner: `src/`, `tests/`, `docs/`, `scripts/`
+- CI über GitHub Actions, Branch-Konvention `feat/*`, `fix/*`, `docs/*`, `chore/*`,
+  Commits nach Conventional Commits
+- Niemals Secrets im Repository – Konfiguration über `.env` (Vorlage: `.env.example`)
+
+## Projekte
+
+| Projekt | Beschreibung | Sichtbarkeit |
+|---------|--------------|--------------|
+| [`project-template`](https://github.com/Podbot-AI0/project-template) | Standardvorlage für neue Repositories | privat |
