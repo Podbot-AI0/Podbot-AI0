@@ -23,3 +23,4 @@ Private und interne Softwareprojekte – einheitlich strukturiert und versionier
 | [`protonmail-desktop-app`](https://github.com/Podbot-AI0/protonmail-desktop-app) | Inoffizieller Desktop-Wrapper für die Proton-Mail-Web-App (Linux & Windows) | privat |
 | [`stromnetz-dashboard`](https://github.com/Podbot-AI0/stromnetz-dashboard) | Live-Dashboard für das deutsche Stromnetz als eigenständige Desktop-App (Linux & Windows) | privat |
 | [`project-template`](https://github.com/Podbot-AI0/project-template) | Standardvorlage für neue Repositories | privat |
+| [`agent-access-bridge`](https://github.com/Podbot-AI0/agent-access-bridge) | LAN-only Host-App für zeitlich begrenzten, agentlosen Gerätezugriff über ADB (Android-Host, Debloat, Audit) | privat |
