@@ -24,3 +24,4 @@ Private und interne Softwareprojekte – einheitlich strukturiert und versionier
 | [`stromnetz-dashboard`](https://github.com/Podbot-AI0/stromnetz-dashboard) | Live-Dashboard für das deutsche Stromnetz als eigenständige Desktop-App (Linux & Windows) | privat |
 | [`project-template`](https://github.com/Podbot-AI0/project-template) | Standardvorlage für neue Repositories | privat |
 | [`agent-access-bridge`](https://github.com/Podbot-AI0/agent-access-bridge) | LAN-only Host-App für zeitlich begrenzten, agentlosen Gerätezugriff über ADB (Android-Host, Debloat, Audit) | privat |
+| [`agent-access-switch`](https://github.com/Podbot-AI0/agent-access-switch) | Kleiner Schalter für den SSH-Fernzugriff: zeigt Zugriff AN/AUS und schaltet ihn um (Linux & Windows) | privat |
